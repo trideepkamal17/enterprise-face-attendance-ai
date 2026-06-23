@@ -1,0 +1,12 @@
+@"
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+uploads/
+logs/
+*.log
+models/
+"@ | Set-Content .gitignore
